@@ -13,7 +13,7 @@ try:
 except Exception:
     pass
 app = FastAPI(title="cancer-registry-api")
-
+# CI/CD deployment version 2
 # 4일차 B19(D 담당)에서 아래 두 줄의 주석을 해제하고 v2로 다시 빌드
 # from prometheus_fastapi_instrumentator import Instrumentator
 # Instrumentator().instrument(app).expose(app)
